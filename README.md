@@ -1,6 +1,6 @@
 # Hi, I'm Hanna 👋
 
-Creative technologist. I build interactive things in WebGL, Arduino, TouchDesigner and Blender, with Claude Code as my engineering partner.
+Creative technologist with 13+ years in interactive. Previously Director of Immersive at Strivr. Now, I build interactive things in WebGL, Arduino, TouchDesigner and Blender, with Claude Code as my engineering partner.
 
 - **Play with it:** [Stretchy Head](https://hannahook.github.io/stretchy-head-template/). Grab a 3D face, stretch it, let it snap back. The [repo](https://github.com/hannahook/stretchy-head-template) includes a step-by-step guide to building your own.
 - **More work:** [hannarodgers.com](https://hannarodgers.com), with experiments at [hannarodgers.com/lab](https://hannarodgers.com/lab)
